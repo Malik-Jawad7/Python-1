@@ -1,0 +1,5 @@
+a = int(input("Enter number 1 :"  ))
+print(type(a))
+b = int(input("Enter number 2 : " ))
+print(type(b))
+print("the sum is ", a + b)
